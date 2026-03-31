@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ListingPilot — Personal Listing Management Tool</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            color: #2c2c2c;
+            background: #fafafa;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 60px 24px;
+        }
+        h1 {
+            font-size: 2.2rem;
+            margin-bottom: 8px;
+            color: #1a1a1a;
+        }
+        .tagline {
+            font-size: 1.1rem;
+            color: #666;
+            margin-bottom: 40px;
+        }
+        h2 {
+            font-size: 1.3rem;
+            margin-top: 36px;
+            margin-bottom: 16px;
+            color: #1a1a1a;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        ul li {
+            padding: 10px 0;
+            padding-left: 28px;
+            position: relative;
+            border-bottom: 1px solid #eee;
+        }
+        ul li:last-child { border-bottom: none; }
+        ul li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 14px;
+            width: 10px;
+            height: 10px;
+            background: #f1592a;
+            border-radius: 50%;
+        }
+        .badge {
+            display: inline-block;
+            background: #f0f0f0;
+            color: #555;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 32px;
+        }
+        .section {
+            background: #fff;
+            border: 1px solid #e8e8e8;
+            border-radius: 12px;
+            padding: 28px;
+            margin-bottom: 24px;
+        }
+        .tech-stack {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 12px;
+        }
+        .tech-tag {
+            background: #f5f5f5;
+            border: 1px solid #ddd;
+            padding: 4px 14px;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            color: #444;
+        }
+        .contact {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid #e0e0e0;
+            color: #777;
+            font-size: 0.9rem;
+        }
+        .contact a { color: #f1592a; text-decoration: none; }
+        .disclaimer {
+            margin-top: 32px;
+            padding: 16px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            color: #999;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>ListingPilot</h1>
+        <p class="tagline">A personal listing management tool for my Etsy shop.</p>
+        <span class="badge">Personal Use Only &mdash; Not Available to the Public</span>
+
+        <div class="section">
+            <h2>What It Does</h2>
+            <ul>
+                <li><strong>Bulk Listing Creation</strong> &mdash; Reads listing data (titles, descriptions, tags, pricing, images) from a local spreadsheet and publishes them to my shop via the Etsy API.</li>
+                <li><strong>Seasonal Updates</strong> &mdash; Bulk-updates tags, titles, and descriptions across multiple listings for seasonal relevance.</li>
+                <li><strong>Inventory Tracking</strong> &mdash; Pulls current listing data to track which products are active, need refreshing, or are sold out.</li>
+                <li><strong>Image Management</strong> &mdash; Uploads product images programmatically when launching new product lines.</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>How It Works</h2>
+            <p>ListingPilot is a Python script that runs locally on my personal computer. It connects directly to the Etsy Open API v3 using OAuth 2.0 authentication. All data is stored locally &mdash; nothing is shared with or transmitted to any third party.</p>
+            <div class="tech-stack">
+                <span class="tech-tag">Python</span>
+                <span class="tech-tag">Etsy API v3</span>
+                <span class="tech-tag">OAuth 2.0</span>
+                <span class="tech-tag">Local Storage</span>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>Why I Built It</h2>
+            <p>I sell coloring books and wall art on Etsy. Each product launch involves creating 50+ listings with titles, descriptions, tags, images, and pricing. Doing this manually takes hours. ListingPilot automates the repetitive parts so I can focus on creating better products.</p>
+        </div>
+
+        <div class="contact">
+            <p><strong>Developer:</strong> Aqil Lakhani</p>
+            <p><strong>Contact:</strong> <a href="mailto:aqil.lakhani8@gmail.com">aqil.lakhani8@gmail.com</a></p>
+        </div>
+
+        <div class="disclaimer">
+            This application uses the Etsy API but is not endorsed or certified by Etsy, Inc. All Etsy trademarks and brand features are the property of Etsy, Inc.
+        </div>
+    </div>
+</body>
+</html>
